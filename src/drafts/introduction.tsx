@@ -40,8 +40,8 @@ const PersonalIntrouction = () => {
               link="https://charm.seas.harvard.edu/"
               text="Center for Human-driven AI Research and Methods (CHARM)"
             />{" "}
-            community. Previously, I earned my bachelor's degree in Computer
-            Science from Tongji University and my master's degree in Computer Science from UC San Diego (where you may know me as "Ray").
+            community. Previously, I earned my master's degree in Computer Science from UC San Diego (where you may know me as "Ray") 
+            and my bachelor's degree in Computer Science from Tongji University.
           </Paragraph>
           <Paragraph>
             I <b>design and build intelligent systems</b> that empower humans to
@@ -94,11 +94,13 @@ const PersonalIntrouction = () => {
             type="warning"
             title={
               <Text>
-                🧳{" "}
+                {/* 🧳{" "}
                 <b>
                   I will be attending VIS 2026 in person (and also as a student volunteer) in Boston--looking forward to (re)VIS-isting old and new friends! <OuterLink link="https://ieeevis.org/year/2026/program/content/?search=ruishi+zou" text="Check out my paper in VIS 2026!" />
-                </b>< br />
+                </b>< br /> */}
                 👋 Always happy to connect and chat!
+                <br />
+                📊 If you are interested in participating in ongoing projects at Variation Lab (with other lab members or me), please check out the information on our lab's <OuterLink link="https://variationlab.seas.harvard.edu/contact" text="Contact" /> page.
               </Text>
             }
           />

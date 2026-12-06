@@ -19,6 +19,8 @@ const publicationData: PubEntrySpec[] = [
     venueFull: "To appear in IEEE Transaction in Visualization and Computer Graphics (2027), special issue for VIS'26 full paper proceedings",
     preprintLink: "https://arxiv.org/abs/2608.00433",
     materialLink: "https://osf.io/fx67m/",
+    slidesLink: "https://docs.google.com/presentation/d/1IodXev8lCb-qXAJ4mpSldOqi-wPLUgdcGPKHAQ4ZwyI/edit?usp=sharing",
+    presentationLink: "https://www.youtube.com/live/miFL6qWlWko?t=3284&si=wS8vKQpW6pxJb22o",
     teaser: "mfv_perception.webp",
   },
   {

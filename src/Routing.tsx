@@ -15,7 +15,7 @@ export default function Routing() {
   return (
     <Routes>
       <Route path={"/"} element={HomepageInDom} />
-      <Route path={"/cv"} element={CVInDom} />
+      {/* <Route path={"/cv"} element={CVInDom} /> */}
       <Route path={"/publication"} element={PublicationInDom} />
       <Route path={"/misc"} element={MiscInDom} />
     </Routes>
