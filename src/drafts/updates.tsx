@@ -117,64 +117,64 @@ const updatesList = [
       </>
     }
   />,
-  <TimeEntry
-    startTime="Oct 20, 2023"
-    // endTime="Oct 22, 2023"
-    content={
-      <>
-        Received Third Price in{" "}
-        <a
-          href="https://mp.weixin.qq.com/s/SAuI2_mpkTafEXgbB3l2Dg"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          C4-HCI 2023 finals
-        </a>
-        . (Hangzhou, China)
-      </>
-    }
-  />,
-  <TimeEntry
-    startTime="Aug 26, 2023"
-    content={
-      <>
-        Met new friends at training session for{" "}
-        <a
-          href="http://hci.oppo.com/EventDynamics/info.aspx?itemid=74091"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          C4-HCI 2023
-        </a>{" "}
-        finalists. (Shenzhen, China)
-      </>
-    }
-  />,
-  <TimeEntry
-    startTime="Aug 17, 2023"
-    content={
-      <>
-        One extended abstract (<b>iTutor</b>) has been accepted to UIST 2023
-        poster track!
-      </>
-    }
-  />,
-  <TimeEntry
-    startTime="Dec 06, 2022"
-    content={
-      <>
-        <b>Forest Orchestra</b> project won the "Award in Creativity" in{" "}
-        <a
-          href="http://hci.oppo.com/EventDynamics/info.aspx?itemid=37455"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          C4-HCI 2022
-        </a>
-        !
-      </>
-    }
-  />,
+  // <TimeEntry
+  //   startTime="Oct 20, 2023"
+  //   // endTime="Oct 22, 2023"
+  //   content={
+  //     <>
+  //       Received Third Price in{" "}
+  //       <a
+  //         href="https://mp.weixin.qq.com/s/SAuI2_mpkTafEXgbB3l2Dg"
+  //         target="_blank"
+  //         rel="noreferrer noopener"
+  //       >
+  //         C4-HCI 2023 finals
+  //       </a>
+  //       . (Hangzhou, China)
+  //     </>
+  //   }
+  // />,
+  // <TimeEntry
+  //   startTime="Aug 26, 2023"
+  //   content={
+  //     <>
+  //       Met new friends at training session for{" "}
+  //       <a
+  //         href="http://hci.oppo.com/EventDynamics/info.aspx?itemid=74091"
+  //         target="_blank"
+  //         rel="noreferrer noopener"
+  //       >
+  //         C4-HCI 2023
+  //       </a>{" "}
+  //       finalists. (Shenzhen, China)
+  //     </>
+  //   }
+  // />,
+  // <TimeEntry
+  //   startTime="Aug 17, 2023"
+  //   content={
+  //     <>
+  //       One extended abstract (<b>iTutor</b>) has been accepted to UIST 2023
+  //       poster track!
+  //     </>
+  //   }
+  // />,
+  // <TimeEntry
+  //   startTime="Dec 06, 2022"
+  //   content={
+  //     <>
+  //       <b>Forest Orchestra</b> project won the "Award in Creativity" in{" "}
+  //       <a
+  //         href="http://hci.oppo.com/EventDynamics/info.aspx?itemid=37455"
+  //         target="_blank"
+  //         rel="noreferrer noopener"
+  //       >
+  //         C4-HCI 2022
+  //       </a>
+  //       !
+  //     </>
+  //   }
+  // />,
 ];
 
 const NewsDisplayList = () => {
