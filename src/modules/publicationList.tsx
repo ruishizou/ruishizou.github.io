@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Space, Typography, Tag, Divider } from "antd";
 import { Link } from "react-router-dom";
 import { LinkOutlined } from "@ant-design/icons";
-import { PubEntrySpec } from "@/types/spec";
+import { AUTHOR_MARKUPS, PubEntrySpec } from "@/types/spec";
 import PubEntry from "@/components/publicationEntry";
 import { useMenuState } from "@/store/menuState";
 import { colorProjection, colorProjectionBg } from "@/constanats/constants";
@@ -104,7 +104,9 @@ const PublicationList: React.FC<PublicationListProps> = ({
         {/* {isSelected && <Text type="secondary">Showing: {filteredData.length}/{publicationData.length},</Text>} */}
         {!isSelected && (
           <Text>
-            * = equal contribution; † = served in a mentorship capacity
+            {Object.values(AUTHOR_MARKUPS)
+              .map(({ symbol, description }) => `${symbol} = ${description}`)
+              .join("; ")}
           </Text>
         )}
       </div>

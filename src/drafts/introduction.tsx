@@ -3,21 +3,15 @@ import OuterLink from "../components/Links/linkText";
 
 import PersonalInfo from "../modules/info";
 import Selfie from "@/assets/selfie4.png";
+import { useProfile } from "./profile";
 const { Text, Paragraph, Title } = Typography;
 
 const PersonalIntrouction = () => {
+  const profile = useProfile()!; // loaded before pages render (see App)
   return (
     <PersonalInfo
       portrait={Selfie}
-      name="Ruishi Zou"
-      affiliation="Harvard University"
-      location="Cambridge, MA, USA"
-      googleScholar="https://scholar.google.com/citations?user=fHRnWkUAAAAJ"
-      github="https://github.com/ruishizou"
-      linkedin="https://www.linkedin.com/in/ruzou"
-      email="mailto:ruishi.ray.zou@gmail.com"
-      orcid="https://orcid.org/0009-0001-3798-6833"
-      twitter="https://twitter.com/ruishi_zou"
+      {...profile}
       personalStatement={
         <>
           <Paragraph>

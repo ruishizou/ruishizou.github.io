@@ -8,13 +8,14 @@ import NewProjectDisplayList from "../drafts/newProjects";
 
 
 import { ProjectList, PublicationList } from "@/modules/index";
-import publicationData from "../drafts/publications";
+import { usePublications } from "../drafts/publications";
 import projectData from "../drafts/newProjects";
 
 const { Paragraph, Text, Title } = Typography;
 const { Content, Header, Footer } = Layout;
 
 const Homepage: React.FC = () => {
+  const publicationData = usePublications()!; // loaded before pages render (see App)
   return (
     <Content id="About">
       {/* <HeaderAnchor></HeaderAnchor> */}

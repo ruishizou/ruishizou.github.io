@@ -24,7 +24,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && tsx scripts/generate-jsonld.ts",
     "serve": "vite preview",
     "gh:deploy": "gh-pages -d dist",
     "gh:deploy-redirect": "gh-pages -d redirect"
@@ -34,6 +34,7 @@
     "@types/node": "^24.5.2",
     "@vitejs/plugin-react": "^5.0.4",
     "baseline-browser-mapping": "^2.10.0",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.2",
     "vite": "^7.1.7"
   }

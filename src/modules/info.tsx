@@ -15,24 +15,9 @@ import { faOrcid } from "@fortawesome/free-brands-svg-icons";
 import { Space, Typography, Image, Divider, Layout, Button, Flex } from "antd";
 import LinkIcon from "../components/Links/linkIcon";
 import useScreenStore from "../store";
+import type { InfoSpec } from "../types/spec";
 
 const { Text, Paragraph, Title } = Typography;
-
-interface InfoSpec {
-  portrait: string;
-  name: string;
-  affiliation?: string;
-  personalStatement: JSX.Element;
-  morePersonalStatement: JSX.Element;
-  googleScholar?: string;
-  github?: string;
-  linkedin?: string;
-  email?: string;
-  twitter?: string;
-  weibo?: string;
-  orcid?: string;
-  location?: string;
-}
 
 const PersonalInfo: React.FC<InfoSpec> = (props) => {
   const { shouldWrap } = useScreenStore();

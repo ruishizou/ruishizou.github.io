@@ -19,15 +19,49 @@ import { useMeasure, useWindowSize } from "react-use";
 import { Image, Space, Typography, Tag, Button, Divider, Flex } from "antd";
 import LinkTag from "@/components/Links/linkTag";
 import { colorProjection } from "@/constanats/constants";
+import { useProfile } from "@/drafts/profile";
 import { Link } from "react-router-dom";
 import { colorBg, colorPrimary } from "../style/globalStyle";
 import useScreenStore from "../store";
 import { faPhotoFilm } from "@fortawesome/free-solid-svg-icons";
-import { PubEntrySpec } from "../types/spec";
+import { AUTHOR_MARKUPS, PubEntrySpec } from "../types/spec";
 const { Text } = Typography;
 
+// "Name, Name*, Name†": names joined by commas, the profile's name in bold, and
+// each markup's symbol appended after the name it applies to.
+const AuthorList: React.FC<Pick<PubEntrySpec, "authors" | "markUps">> = ({
+  authors,
+  markUps,
+}) => {
+  const selfName = useProfile()?.name;
+  return (
+    <>
+      {authors.map((name, i) => {
+        const symbols = (markUps?.[name] ?? [])
+          .map((markup) => AUTHOR_MARKUPS[markup].symbol)
+          .join("");
+        return (
+          <React.Fragment key={i}>
+            {i > 0 && ", "}
+            {name === selfName ? <b>{name}</b> : name}
+            {symbols}
+          </React.Fragment>
+        );
+      })}
+    </>
+  );
+};
 
 
+
+
+const venueLabel = ({ venueShort, venueType, year }: PubEntrySpec): string => {
+  if (!venueShort) return venueType;
+  if (venueType === "Conference" || venueType === "Workshop") {
+    return `${venueShort}'${String(year).slice(-2)}`;
+  }
+  return venueShort;
+};
 
 const PubEntry: React.FC<PubEntrySpec> = (props: PubEntrySpec) => {
   const { width, shouldWrap } = useScreenStore();
@@ -221,11 +255,13 @@ const PubEntry: React.FC<PubEntrySpec> = (props: PubEntrySpec) => {
             <Divider orientation="vertical" />
           </>
         ) : null}
-        <Text style={{ padding: "0 0 4px 0" }}>{props.authors}</Text>
+        <Text style={{ padding: "0 0 4px 0" }}>
+          <AuthorList authors={props.authors} markUps={props.markUps} />
+        </Text>
         <div style={{ padding: "0 0 4px 0" }}>
           <Tag color={colorProjection[props.venueType]}>
             <i>
-              <b>{props.venueShort ? props.venueShort : props.venueType}</b>
+              <b>{venueLabel(props)}</b>
             </i>
           </Tag>
           <Text italic={true}>{" "}{props.venueFull}</Text>

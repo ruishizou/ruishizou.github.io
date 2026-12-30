@@ -4,7 +4,7 @@ import ProjectArchiveList from "../drafts/deprecated/project_archive";
 import ProjectDisplayList from "../drafts/projects";
 import PrecenseOnWeb from "../drafts/deprecated/web_presence";
 import WebLinks from "../drafts/links";
-import Moments from "../drafts/moments";
+import Moments from "../drafts/deprecated/moments";
 const { Paragraph, Text, Title } = Typography;
 const { Content, Header, Footer } = Layout;
 

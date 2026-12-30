@@ -1,0 +1,28 @@
+{
+  "name": "Ruishi Zou",
+  "givenName": "Ruishi",
+  "familyName": "Zou",
+  "title": "PhD Student",
+  "summary": "Ruishi Zou is a PhD student in Computer Science at Harvard University. His research lies at the intersection of human-computer interaction (HCI), information visualization, and human-centered AI, with applications in health and legal informatics.",
+  "affiliation": "Harvard University",
+  "affiliationUrl": "https://www.harvard.edu/",
+  "groups": [
+    { "name": "Variation Lab", "url": "http://variationlab.seas.harvard.edu/" },
+    { "name": "Center for Human-driven AI Research and Methods (CHARM)", "url": "https://charm.seas.harvard.edu/" }
+  ],
+  "education": ["University of California San Diego", "Tongji University"],
+  "location": "Cambridge, MA, USA",
+  "interests": [
+    "Human-computer interaction",
+    "Visualization",
+    "Human-centered AI",
+    "Health informatics",
+    "Legal informatics"
+  ],
+  "googleScholar": "https://scholar.google.com/citations?user=fHRnWkUAAAAJ",
+  "orcid": "https://orcid.org/0009-0001-3798-6833",
+  "github": "https://github.com/ruishizou",
+  "linkedin": "https://www.linkedin.com/in/ruzou",
+  "twitter": "https://twitter.com/ruishi_zou",
+  "email": "mailto:ruishizou@g.harvard.edu"
+}
